@@ -133,3 +133,4 @@ devtools-engine/
 MIT License — see [LICENSE](LICENSE) for details.
 
 <!-- LIM-47788 acceptance: commit A, pushed while AI SAST is off -->
+<!-- LIM-47788 acceptance: PR commit scanned by the old scanner while AI SAST is off -->
