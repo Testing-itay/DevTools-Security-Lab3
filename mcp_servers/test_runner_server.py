@@ -1,4 +1,5 @@
 """MCP Server: Test Runner — Execute and report on test suites."""
+# Reviewed for LIM-47788: only this comment line is new in this file.
 import argparse
 import json
 import subprocess
